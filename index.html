@@ -1,0 +1,25 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Гібридна нейтронна зоря — моделі TOV</title>
+<link rel="stylesheet" href="main.css"></head><body>
+<main><div class="flex between over"><span id="heading">TOV &nbsp; / &nbsp; RG(SLy4) + MIT</span><span>b = B<sup>1/4</sup></span></div>
+<h1>Гібридна нейтронна зоря</h1>
+<nav id="models" aria-label="Модель зорі"><button>b = 175 МеВ</button><button aria-pressed="true">b = 185 МеВ</button><button>b = 190 МеВ</button><button>b = 190 МеВ · Pц = 120</button></nav>
+<p id="origin">Для обраної моделі центральний тиск становить 423,91 МеВ/фм³.</p>
+<div id="fallback"><img src="star.png" width="540" height="540" alt="Кваркове ядро гібридної зорі за b = 185 МеВ"><p>Якщо бачиш лише зображення, відкрий посилання на модель у браузері з увімкненим JavaScript.</p></div>
+<div class="split">
+<section class="view"><div class="flex between small"><div class="flex" id="mode"><button>3D-розріз</button><button>Переріз</button></div><button id="reset" class="tiny">Скинути вигляд</button></div>
+<canvas id="star" tabindex="0" role="img" aria-label="Розріз зорі. Клавіші зі стрілками змінюють кут огляду."></canvas>
+<div class="center"><button id="spin" type="button" aria-pressed="false">Обертати</button><span id="help" class="small"></span></div>
+<div class="legend"><div class="flex between"><span>Густина енергії ε, МеВ/фм³</span><span>Біла лінія — межа ядра</span></div><div class="grad" id="colors"></div><div class="flex between"><span>0</span><span>450</span><span>900</span><span>1350</span><span>1800</span><span>2250</span></div></div></section>
+<section class="right"><h2 id="top"></h2>
+<div class="readings"><div><span>Маса зорі</span><b id="mass"></b></div><div><span>Радіус зорі</span><b id="radius"></b></div><div><span>Радіус ядра</span><b class="hot" id="core"></b></div></div>
+<div class="flex between small"><div class="flex" id="vars"><button>Густина енергії</button><button>Тиск</button></div><span id="axis"></span></div>
+<canvas class="plot" id="plot" role="img" aria-label="Радіальний профіль від центра зорі до поверхні"></canvas>
+<div class="flex between"><label class="small" for="range">Відстань від центра</label><span class="value" id="location"></span></div><input type="range" min="0" max="10000" id="range" aria-label="Вибрати радіус у зорі">
+<div class="flex between" id="now" aria-live="polite"><span id="phase"></span><span id="measure"></span></div>
+<div class="band" style="margin-top:18px"><div class="flex between"><h2>Межа фаз</h2><button id="jump">Показати межу</button></div>
+<p id="compare" class="notes"></p></div></section>
+</div>
+<footer><div>Показано рівноважні моделі. Радіальну стійкість визначають окремо. Освітлення у 3D умовне. Для порівняння густини за кольором обери «Переріз».</div></footer>
+</main>
+
+<script src="viewer.js" defer></script></body></html>
